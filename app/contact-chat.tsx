@@ -25,7 +25,7 @@ import { Colors, Shadows, BorderRadius, Spacing, Typography } from '@/constants/
 import { getLastTypingTag, replaceTypingTag, parseTaggedEntities, getCommonHashTags, type TaggedEntity } from '@/lib/tagParser';
 import LoadingSpinner from '@/components/ui/LoadingSpinner';
 import NotificationBanner from '@/components/ui/NotificationBanner';
-import { useFocusEffect, useNavigation } from "expo-router/react-navigation";
+import { useFocusEffect, useNavigation } from "@react-navigation/native";
 import type { RealtimeChannel } from "@supabase/supabase-js";
 import KeyboardSafeView from '@/components/KeyboardSafeView';
 
